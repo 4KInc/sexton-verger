@@ -1,5 +1,5 @@
 # Run log: Sexton Verger
-Date: Fri 4 Dec 2026 (all times CST). Crew: kirocrew 0.14.1, Kiro CLI under it: 3.8.2. Repository HEAD when the app was written: `a2b9448` (the app was not committed at that point). Everything below ran; nothing is estimated. The tool names, counts and final lines are read from each run's chat transcript.
+Date: Fri 4 Dec 2026 (all times CST). Crew: kirocrew 0.14.1, Kiro CLI under it: 3.8.2. Repository HEAD when the app was written: `6a03fec` (the app was not committed at that point). Everything below ran; nothing is estimated. The tool names, counts and final lines are read from each run's chat transcript.
 ## Setup commands and what happened
 | Step | Command | Result |
 | --- | --- | --- |
