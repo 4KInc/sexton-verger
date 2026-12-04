@@ -1,5 +1,5 @@
 # Sexton Verger: a Kiro Crew app
-This is the Kiro Crew app of [Sexton](https://github.com/4KInc/sexton), the public register of retired geostationary satellites. It was copied from `crew/sexton-verger` in that repository, at its HEAD commit `a2b9448` (the app was written on top of that commit and was not yet committed there). Sexton is the source of truth: change the app there, not here.
+This is the Kiro Crew app of [Sexton](https://github.com/4KInc/sexton), the public register of retired geostationary satellites. It was copied from `crew/sexton-verger` in that repository, as committed there in `f4f6f00`. Sexton is the source of truth: change the app there, not here.
 Sexton Verger answers from the Sexton register of retired geostationary satellites. It is read-only. It has one agent, `verger`, and it uses only the five Sexton MCP tools: `is_buried`, `census`, `explain`, `list` and `parish`.
 It does two kinds of task. Each ends with exactly one final line in plain text.
 1. **Register check.** It calls `census` once, reads the README's "## The headline number" and "## Census" sections, and compares every number that both state. It never computes a number itself.
